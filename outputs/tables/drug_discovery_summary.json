@@ -1,0 +1,13 @@
+{
+  "total_drug_candidates": 17,
+  "unique_drugs": 15,
+  "unique_targets": 5,
+  "approved_drugs": 10,
+  "phase3_drugs": 5,
+  "top_drug": "Tralokinumab",
+  "top_drug_score": 0.26648077676307574,
+  "top_drug_target": "POSTN",
+  "top_drug_phase": "Approved",
+  "mean_druggability": 0.8811764705882352,
+  "ml_validation_auc": 0.7549019607843137
+}

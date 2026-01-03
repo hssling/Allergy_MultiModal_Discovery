@@ -1,0 +1,11 @@
+Drug,Target,Status,Indications,Target_Score,Repurpose_Score
+Tezepelumab,TSLP,Approved,Asthma,8.452867281810242,1.0
+Omalizumab,IgE (FCER1A path),Approved,"Asthma, CIU",8.319769645367671,0.9842541433568956
+Dupilumab,IL4R,Approved,"AD, Asthma, CRSwNP",7.434752028004131,0.8795538578965983
+Ruxolitinib,JAK1/2,Approved,AD (Topical),7.144091899758632,0.845167877547543
+Upadacitinib,JAK1,Approved,AD,7.144091899758632,0.845167877547543
+Cetirizine,HRH1,Approved,"Rhinitis, Urticaria",4.952544444973137,0.5859011244185197
+Montelukast,ALOX5 (CysLT1),Approved,"Asthma, Rhinitis",4.734830415923603,0.5601448902566473
+Fevipiprant,PTGDR2,Phase 3,Asthma,4.333307928252617,0.5126435544040161
+Mepolizumab,IL5,Approved,Severe Asthma,3.2197097286730347,0.38090148837442894
+Imatinib,KIT,Approved,Mastocytosis (Repurpose Potential),2.8993351204629483,0.34300019434849505
